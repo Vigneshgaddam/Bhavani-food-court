@@ -1,0 +1,10 @@
+{
+  "name": "@bhavani/rider",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "echo 'Rider app placeholder'",
+    "build": "echo 'Rider build placeholder'",
+    "lint": "echo 'Rider lint placeholder'"
+  }
+}

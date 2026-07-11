@@ -1,0 +1,10 @@
+{
+  "name": "@bhavani/kitchen",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "echo 'Kitchen app placeholder'",
+    "build": "echo 'Kitchen build placeholder'",
+    "lint": "echo 'Kitchen lint placeholder'"
+  }
+}

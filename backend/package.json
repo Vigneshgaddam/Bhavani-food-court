@@ -1,0 +1,10 @@
+{
+  "name": "@bhavani/backend",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "node server.js",
+    "build": "echo 'Backend build placeholder'",
+    "lint": "echo 'Backend lint placeholder'"
+  }
+}

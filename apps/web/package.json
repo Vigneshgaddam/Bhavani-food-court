@@ -1,0 +1,10 @@
+{
+  "name": "@bhavani/web",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "echo 'Next.js web app placeholder'",
+    "build": "echo 'Web build placeholder'",
+    "lint": "echo 'Web lint placeholder'"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "@bhavani/admin",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "echo 'Admin app placeholder'",
+    "build": "echo 'Admin build placeholder'",
+    "lint": "echo 'Admin lint placeholder'"
+  }
+}
